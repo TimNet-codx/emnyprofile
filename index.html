@@ -1,0 +1,1812 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Agbeniga Emmanuel — Business Consultant &amp; Real Estate Advisor
+    </title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              accent: "#C68B2C",
+              "light-primary": "#003B27",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#14533B",
+              "light-on-primary-container": "#89C5A6",
+              "light-secondary": "#825500",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#FCBA57",
+              "light-on-secondary-container": "#724A00",
+              "light-tertiary": "#562222",
+              "light-on-tertiary": "#FFFFFF",
+              "light-tertiary-container": "#723837",
+              "light-on-tertiary-container": "#F3A4A1",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#FBF9F4",
+              "light-on-background": "#1B1C19",
+              "light-surface": "#FBF9F4",
+              "light-surface-dim": "#DBDAD5",
+              "light-surface-bright": "#FBF9F4",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#F5F3EE",
+              "light-surface-container": "#F0EEE9",
+              "light-surface-container-high": "#EAE8E3",
+              "light-surface-container-highest": "#E4E2DD",
+              "light-on-surface": "#1B1C19",
+              "light-surface-variant": "#DCE5DD",
+              "light-on-surface-variant": "#404943",
+              "light-outline": "#707973",
+              "light-outline-variant": "#BFC9C1",
+              "light-inverse-surface": "#30312E",
+              "light-inverse-on-surface": "#F2F1EC",
+              "light-inverse-primary": "#96D4B4",
+              "dark-primary": "#96D4B4",
+              "dark-on-primary": "#003825",
+              "dark-primary-container": "#14533B",
+              "dark-on-primary-container": "#89C5A6",
+              "dark-secondary": "#FCBA57",
+              "dark-on-secondary": "#452B00",
+              "dark-secondary-container": "#9C6700",
+              "dark-on-secondary-container": "#FFF7F1",
+              "dark-tertiary": "#FFB3B0",
+              "dark-on-tertiary": "#532020",
+              "dark-tertiary-container": "#723837",
+              "dark-on-tertiary-container": "#F3A4A1",
+              "dark-error": "#FFB4AB",
+              "dark-on-error": "#690005",
+              "dark-error-container": "#93000A",
+              "dark-on-error-container": "#FFDAD6",
+              "dark-background": "#131411",
+              "dark-on-background": "#E4E2DD",
+              "dark-surface": "#131411",
+              "dark-surface-dim": "#131411",
+              "dark-surface-bright": "#393936",
+              "dark-surface-container-lowest": "#0E0E0C",
+              "dark-surface-container-low": "#1B1C19",
+              "dark-surface-container": "#1F201D",
+              "dark-surface-container-high": "#2A2A27",
+              "dark-surface-container-highest": "#343532",
+              "dark-on-surface": "#E4E2DD",
+              "dark-surface-variant": "#404943",
+              "dark-on-surface-variant": "#BFC9C1",
+              "dark-outline": "#8A938C",
+              "dark-outline-variant": "#404943",
+              "dark-inverse-surface": "#E4E2DD",
+              "dark-inverse-on-surface": "#30312E",
+              "dark-inverse-primary": "#2E694F",
+            },
+            borderRadius: {
+              sm: "8px",
+              DEFAULT: "12px",
+              md: "12px",
+              lg: "20px",
+              xl: "28px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "48px",
+              "page-margin": "20px",
+            },
+            fontFamily: {
+              display: ['"Instrument Serif"', "sans-serif"],
+              headline: ['"Instrument Serif"', "sans-serif"],
+              title: ['"Instrument Sans"', "sans-serif"],
+              body: ['"Instrument Sans"', "sans-serif"],
+              label: ['"Instrument Sans"', "sans-serif"],
+            },
+            fontSize: {
+              "display-lg": [
+                "56px",
+                {
+                  lineHeight: "62px",
+                  letterSpacing: "-0.5px",
+                  fontWeight: "400",
+                },
+              ],
+              "display-lg-mobile": [
+                "32px",
+                {
+                  lineHeight: "38px",
+                  letterSpacing: "-0.25px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-lg": [
+                "36px",
+                {
+                  lineHeight: "42px",
+                  letterSpacing: "-0.25px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-lg-mobile": [
+                "28px",
+                {
+                  lineHeight: "34px",
+                  letterSpacing: "-0.2px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                {
+                  lineHeight: "30px",
+                  letterSpacing: "-0.2px",
+                  fontWeight: "600",
+                },
+              ],
+              "title-lg": [
+                "18px",
+                {
+                  lineHeight: "26px",
+                  letterSpacing: "-0.1px",
+                  fontWeight: "600",
+                },
+              ],
+              "title-md": [
+                "16px",
+                { lineHeight: "24px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "body-lg": [
+                "16px",
+                { lineHeight: "26px", letterSpacing: "0px", fontWeight: "400" },
+              ],
+              "body-md": [
+                "14px",
+                { lineHeight: "22px", letterSpacing: "0px", fontWeight: "400" },
+              ],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.1px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.2px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.4px",
+                  fontWeight: "500",
+                },
+              ],
+            },
+            transitionDuration: {
+              "state-change": "150ms",
+              "surface-enter": "260ms",
+              "surface-exit": "160ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+              "surface-exit": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-exit": "cubic-bezier(0.3, 0, 1, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined")
+        module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined,
+      .material-symbols-rounded,
+      .material-symbols-sharp,
+      .material-icons {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .ambient-card {
+        box-shadow: 0 8px 30px -12px rgba(27, 28, 25, 0.08);
+      }
+    </style>
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div
+      class="min-h-[1024px] flex flex-col"
+      data-stitch-vh="min-h-[1024px]===min-h-screen"
+    >
+      <!-- Top Navigation -->
+      <header
+        class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant"
+      >
+        <div
+          class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg"
+        >
+          <a
+            href="#top"
+            class="flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary transition-colors duration-state-change"
+          >
+            <span
+              class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md shrink-0"
+              >AE</span
+            >
+            <span
+              data-design-text-token="title-md"
+              class="font-title text-title-md"
+              >Agbeniga Emmanuel Iyanuolauwa</span
+            >
+          </a>
+
+          <nav
+            aria-label="Primary navigation"
+            class="hidden md:flex items-center gap-gutter-lg"
+          >
+            <a
+              href="#advisory"
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+              >Advisory</a
+            >
+            <a
+              href="#affiliations"
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+              >Real Estate</a
+            >
+            <a
+              href="#presence"
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+              >Public Presence</a
+            >
+            <a
+              href="#contact"
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              type="button"
+              onclick="selectInquiryTopic('&#39;Business Consulting&#39;')"
+              class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Book a consultation</span
+              >
+            </button>
+
+            <button
+              data-component-id="button-icon"
+              data-component-type="button"
+              data-component-variant="icon"
+              type="button"
+              aria-label="Toggle navigation menu"
+              onclick="toggleMobileMenu()"
+              class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change"
+            >
+              <span
+                class="material-symbols-outlined text-title-lg"
+                aria-hidden="true"
+                >menu</span
+              >
+            </button>
+          </div>
+        </div>
+
+        <nav
+          id="mobile-nav"
+          hidden
+          aria-label="Mobile navigation"
+          class="md:hidden px-page-margin pb-gutter-md pt-gutter-sm flex flex-col gap-gutter-sm border-t border-light-outline-variant bg-light-surface"
+        >
+          <a
+            href="#advisory"
+            onclick="toggleMobileMenu()"
+            data-design-text-token="label-lg"
+            class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary"
+            >Advisory &amp; Services</a
+          >
+          <a
+            href="#affiliations"
+            onclick="toggleMobileMenu()"
+            data-design-text-token="label-lg"
+            class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary"
+            >Real Estate &amp; Affiliations</a
+          >
+          <a
+            href="#presence"
+            onclick="toggleMobileMenu()"
+            data-design-text-token="label-lg"
+            class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary"
+            >Public Presence</a
+          >
+          <a
+            href="#contact"
+            onclick="toggleMobileMenu()"
+            data-design-text-token="label-lg"
+            class="py-gutter-xs font-label text-label-lg text-light-primary"
+            >Book or Inquire</a
+          >
+        </nav>
+      </header>
+
+      <!-- Main Responsive Grid: Stacked on Mobile/Tablet -> Sticky Profile Rail (4 cols) + Scrolling Narrative (8 cols) on Desktop -->
+      <main
+        id="top"
+        class="flex-1 max-w-6xl w-full mx-auto px-page-margin md:px-gutter-xl py-gutter-lg lg:py-section"
+      >
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-start"
+        >
+          <!-- Left Sticky Profile Rail -->
+          <aside
+            class="lg:col-span-4 lg:sticky lg:top-24 flex flex-col gap-gutter-lg"
+          >
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="bg-light-surface-container-lowest rounded-lg p-gutter-md sm:p-gutter-lg ambient-card flex flex-col gap-gutter-md"
+            >
+              <div
+                class="rounded-md overflow-hidden bg-light-surface-container-low aspect-[4/5] max-w-sm mx-auto lg:max-w-none w-full"
+              >
+                <img
+                  src="images/image_1.png"
+                  alt="Portrait of Agbeniga Emmanuel in Enugu State"
+                  class="w-full h-full object-cover object-top"
+                />
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span
+                    data-component-id="badge-status"
+                    data-component-type="badge"
+                    data-component-variant="status"
+                    role="status"
+                    class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant"
+                  >
+                    <span
+                      class="material-symbols-outlined text-label-md"
+                      aria-hidden="true"
+                      >location_on</span
+                    >
+                    <span
+                      data-design-text-token="label-sm"
+                      class="font-label text-label-sm"
+                      >Enugu State, Nigeria</span
+                    >
+                  </span>
+                </div>
+
+                <h1
+                  data-component-id="typography-display"
+                  data-component-type="typography"
+                  data-component-variant="display"
+                  data-design-text-token="display-lg"
+                  class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance pt-gutter-xs"
+                >
+                  Agbeniga Emmanuel Iyanuolauwa
+                </h1>
+
+                <p
+                  data-design-text-token="title-md"
+                  class="font-title text-title-md text-light-primary"
+                >
+                  Business Consultant &amp; Digital Professional
+                </p>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Cross-functional advisor connecting commercial strategy, brand
+                  growth, leadership development, and real estate.
+                </p>
+              </div>
+
+              <!-- 3 Primary Actions -->
+              <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+                <button
+                  data-component-id="button-with-icon"
+                  data-component-type="button"
+                  data-component-variant="with-icon"
+                  type="button"
+                  onclick="selectInquiryTopic('&#39;Business Consulting&#39;')"
+                  class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="material-symbols-outlined text-title-lg"
+                    aria-hidden="true"
+                    >calendar_month</span
+                  >
+                  <span
+                    data-design-text-token="label-lg"
+                    class="font-label text-label-lg"
+                    >Book a consultation</span
+                  >
+                </button>
+
+                <button
+                  data-component-id="button-secondary"
+                  data-component-type="button"
+                  data-component-variant="secondary"
+                  type="button"
+                  onclick="
+                    selectInquiryTopic('&#39;Real Estate &amp; Property&#39;')
+                  "
+                  class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="material-symbols-outlined text-title-lg"
+                    aria-hidden="true"
+                    >domain</span
+                  >
+                  <span
+                    data-design-text-token="label-lg"
+                    class="font-label text-label-lg"
+                    >Inquire about properties</span
+                  >
+                </button>
+
+                <a
+                  href="https://ng.linkedin.com/in/agbeniga-emmanuel-a305aa35a"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"
+                >
+                  <span
+                    data-design-text-token="label-lg"
+                    class="font-label text-label-lg"
+                    >Connect on LinkedIn</span
+                  >
+                  <span
+                    class="material-symbols-outlined text-title-md"
+                    aria-hidden="true"
+                    >open_in_new</span
+                  >
+                </a>
+              </div>
+            </article>
+          </aside>
+
+          <!-- Right Scrolling Narrative Content -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-xl lg:gap-section">
+            <!-- Executive Summary & Key Signals -->
+            <section class="flex flex-col gap-gutter-md lg:gap-gutter-lg">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md border-b border-light-outline-variant pb-gutter-md"
+              >
+                <h2
+                  data-design-text-token="headline-lg"
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance"
+                >
+                  A cross-functional approach to business growth
+                </h2>
+                <span
+                  data-component-id="badge-numeric"
+                  data-component-type="badge"
+                  data-component-variant="numeric"
+                  role="status"
+                  class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container self-start sm:self-auto shrink-0"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm tabular-nums"
+                    >~4,000 Followers</span
+                  >
+                </span>
+              </div>
+
+              <p
+                data-design-text-token="body-lg"
+                class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose"
+              >
+                Based in Enugu State, Agbeniga Emmanuel Iyanuolauwa works at the
+                intersection of business consulting, digital expertise,
+                leadership development, and real estate. Rather than operating
+                in a single silo, his practice pairs commercial strategy with
+                practical execution—helping organizations grow their brand
+                presence, navigate change, and build lasting property assets.
+              </p>
+
+              <div
+                class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md lg:gap-gutter-lg"
+              >
+                <div
+                  class="bg-light-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-secondary"
+                    >Primary Focus</span
+                  >
+                  <p
+                    data-design-text-token="title-lg"
+                    class="font-title text-title-lg text-light-on-surface"
+                  >
+                    Advisory &amp; Commercial Growth
+                  </p>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Management consulting, brand positioning, advertising, and
+                    organizational change support.
+                  </p>
+                </div>
+                <div
+                  class="bg-light-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-secondary"
+                    >Property Practice</span
+                  >
+                  <p
+                    data-design-text-token="title-lg"
+                    class="font-title text-title-lg text-light-on-surface"
+                  >
+                    Real Estate &amp; Management
+                  </p>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Commercial real estate, residential developments, and
+                    ongoing property management services.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Advisory & Service Areas -->
+            <section
+              id="advisory"
+              class="flex flex-col gap-gutter-md lg:gap-gutter-lg scroll-mt-24"
+            >
+              <div
+                class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2
+                    data-design-text-token="headline-lg"
+                    class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"
+                  >
+                    Advisory &amp; service areas
+                  </h2>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Eight core disciplines spanning commercial advisory and
+                    property services.
+                  </p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div
+                  class="flex flex-wrap sm:inline-flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-low w-full sm:w-auto shrink-0"
+                  role="tablist"
+                  aria-label="Service categories"
+                >
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    data-filter="all"
+                    onclick="filterServices('&#39;all&#39;, this')"
+                    class="service-tab flex-1 sm:flex-initial px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change"
+                  >
+                    All (8)
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    data-filter="consulting"
+                    onclick="filterServices('&#39;consulting&#39;, this')"
+                    class="service-tab flex-1 sm:flex-initial px-gutter-md py-gutter-xs rounded-sm font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                  >
+                    Consulting &amp; Brand
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    data-filter="realestate"
+                    onclick="filterServices('&#39;realestate&#39;, this')"
+                    class="service-tab flex-1 sm:flex-initial px-gutter-md py-gutter-xs rounded-sm font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                  >
+                    Real Estate
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch"
+                id="services-grid"
+              >
+                <article
+                  data-category="consulting"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Consulting</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Business &amp; Management Consulting
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Structured commercial strategy and practical
+                    business-development support for growing enterprises.
+                  </p>
+                </article>
+
+                <article
+                  data-category="consulting"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Brand &amp; Growth</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Brand Consulting
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Clarifying market positioning and brand identity to build
+                    trust with clients and partners.
+                  </p>
+                </article>
+
+                <article
+                  data-category="consulting"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Digital &amp; Media</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Advertising
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Audience-focused campaign strategy connecting digital
+                    visibility with measurable inquiries.
+                  </p>
+                </article>
+
+                <article
+                  data-category="consulting"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Operations</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Change Management
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Guiding teams and leadership through organizational
+                    transitions with clear alignment.
+                  </p>
+                </article>
+
+                <article
+                  data-category="consulting"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >People</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Leadership Development
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Equipping founders and emerging managers with resilient
+                    leadership habits and clarity.
+                  </p>
+                </article>
+
+                <article
+                  data-category="realestate"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Real Estate</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Real Estate Advisory
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Guidance on residential and investment property
+                    opportunities in Enugu State and beyond.
+                  </p>
+                </article>
+
+                <article
+                  data-category="realestate"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Real Estate</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Property Management
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Oversight, tenant coordination, and asset stewardship to
+                    protect long-term property value.
+                  </p>
+                </article>
+
+                <article
+                  data-category="realestate"
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col gap-gutter-xs"
+                >
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-secondary"
+                    >Real Estate</span
+                  >
+                  <h3
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Commercial Real Estate
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Supporting businesses with commercial space acquisition,
+                    development advisory, and leasing.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <!-- Real Estate & Consulting Affiliations -->
+            <section
+              id="affiliations"
+              class="flex flex-col gap-gutter-md lg:gap-gutter-lg scroll-mt-24"
+            >
+              <div class="flex flex-col gap-gutter-xs">
+                <h2
+                  data-design-text-token="headline-lg"
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"
+                >
+                  Real estate &amp; consulting affiliations
+                </h2>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant"
+                >
+                  Organizations associated with Emmanuel&#39;s public profile
+                  and professional records.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <article
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="bg-light-surface-container-lowest rounded-lg p-gutter-lg ambient-card flex flex-col sm:flex-row items-start justify-between gap-gutter-md sm:gap-gutter-lg"
+                >
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <h3
+                        data-design-text-token="title-lg"
+                        class="font-title text-title-lg text-light-on-surface"
+                      >
+                        Kings Homes and Properties
+                      </h3>
+                      <span
+                        class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm"
+                        >Primary Affiliation</span
+                      >
+                    </div>
+                    <p
+                      data-design-text-token="body-md"
+                      class="font-body text-body-md text-light-on-surface-variant max-w-prose"
+                    >
+                      Publicly listed professional affiliation centering on real
+                      estate, property management, and commercial property
+                      services.
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="
+                      selectInquiryTopic('&#39;Real Estate &amp; Property&#39;')
+                    "
+                    class="shrink-0 inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change"
+                  >
+                    <span>Inquire</span>
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >arrow_forward</span
+                    >
+                  </button>
+                </article>
+
+                <div
+                  class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch"
+                >
+                  <article
+                    class="bg-light-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs"
+                  >
+                    <span
+                      data-design-text-token="label-sm"
+                      class="font-label text-label-sm text-light-on-surface-variant"
+                      >Business Consultant</span
+                    >
+                    <h3
+                      data-design-text-token="title-md"
+                      class="font-title text-title-md text-light-on-surface"
+                    >
+                      Sedar Homes Smart Developers
+                    </h3>
+                    <p
+                      data-design-text-token="body-md"
+                      class="font-body text-body-md text-light-on-surface-variant"
+                    >
+                      Associated in professional-data records as a business
+                      consultant supporting property development strategy.
+                    </p>
+                  </article>
+
+                  <article
+                    class="bg-light-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs"
+                  >
+                    <span
+                      data-design-text-token="label-sm"
+                      class="font-label text-label-sm text-light-on-surface-variant tabular-nums"
+                      >Since 2020</span
+                    >
+                    <h3
+                      data-design-text-token="title-md"
+                      class="font-title text-title-md text-light-on-surface"
+                    >
+                      Kings Global Investment
+                    </h3>
+                    <p
+                      data-design-text-token="body-md"
+                      class="font-body text-body-md text-light-on-surface-variant"
+                    >
+                      Listed in supplementary professional records for
+                      leadership-consulting work dating from 2020.
+                    </p>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- Public Presence & Reflections -->
+            <section
+              id="presence"
+              class="flex flex-col gap-gutter-md lg:gap-gutter-lg scroll-mt-24"
+            >
+              <div class="flex flex-col gap-gutter-xs">
+                <h2
+                  data-design-text-token="headline-lg"
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"
+                >
+                  Public presence &amp; reflections
+                </h2>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant"
+                >
+                  An active LinkedIn community of roughly 4,000 followers
+                  engaging with practical business and personal-development
+                  writing.
+                </p>
+              </div>
+
+              <a
+                href="https://ng.linkedin.com/in/agbeniga-emmanuel-a305aa35a"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-component-id="card-interactive"
+                data-component-type="card"
+                data-component-variant="interactive"
+                class="bg-light-primary-container text-light-on-primary rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-md md:gap-gutter-lg hover:bg-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <span
+                    data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-light-on-primary-container"
+                    >LinkedIn Profile · ~4,000 Followers</span
+                  >
+                  <h3
+                    data-design-text-token="headline-md"
+                    class="font-title text-title-lg md:text-headline-md text-light-on-primary"
+                  >
+                    Business, entrepreneurship, leadership, and faith-oriented
+                    reflections
+                  </h3>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-primary-container max-w-prose"
+                  >
+                    Follow Emmanuel&#39;s recent posts combining commercial
+                    lessons with motivational and personal-development
+                    perspectives.
+                  </p>
+                </div>
+                <span
+                  class="self-start md:self-auto shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-md bg-light-surface-container-lowest text-light-primary font-label text-label-lg"
+                >
+                  <span>View LinkedIn</span>
+                  <span
+                    class="material-symbols-outlined text-title-md"
+                    aria-hidden="true"
+                    >open_in_new</span
+                  >
+                </span>
+              </a>
+            </section>
+
+            <!-- Contact & Booking Consultation -->
+            <section
+              id="contact"
+              class="bg-light-surface-container-lowest rounded-lg p-gutter-lg md:p-gutter-xl ambient-card flex flex-col gap-gutter-lg scroll-mt-24"
+            >
+              <div
+                class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2
+                    data-design-text-token="headline-lg"
+                    class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"
+                  >
+                    Contact &amp; consultation booking
+                  </h2>
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Send a direct inquiry or schedule a dedicated consulting or
+                    property advisory session.
+                  </p>
+                </div>
+
+                <!-- Mode Switcher -->
+                <div
+                  class="flex sm:inline-flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-low w-full sm:w-auto shrink-0"
+                  role="tablist"
+                  aria-label="Contact or booking mode"
+                >
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    id="tab-booking"
+                    onclick="switchContactMode('&#39;booking&#39;')"
+                    class="contact-mode-tab flex-1 sm:flex-initial px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change"
+                  >
+                    Book Consultation
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    id="tab-message"
+                    onclick="switchContactMode('&#39;message&#39;')"
+                    class="contact-mode-tab flex-1 sm:flex-initial px-gutter-md py-gutter-xs rounded-sm font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                  >
+                    Send Message
+                  </button>
+                </div>
+              </div>
+
+              <!-- Direct Contact Strip -->
+              <div
+                class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md bg-light-surface-container-low rounded-md p-gutter-md"
+              >
+                <div class="flex items-start gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-primary text-title-lg shrink-0"
+                    aria-hidden="true"
+                    >location_on</span
+                  >
+                  <div class="flex flex-col">
+                    <span
+                      data-design-text-token="label-sm"
+                      class="font-label text-label-sm text-light-secondary"
+                      >Office Base</span
+                    >
+                    <span
+                      data-design-text-token="body-md"
+                      class="font-body text-body-md text-light-on-surface"
+                      >Enugu State, Nigeria</span
+                    >
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-primary text-title-lg shrink-0"
+                    aria-hidden="true"
+                    >schedule</span
+                  >
+                  <div class="flex flex-col">
+                    <span
+                      data-design-text-token="label-sm"
+                      class="font-label text-label-sm text-light-secondary"
+                      >Advisory Hours</span
+                    >
+                    <span
+                      data-design-text-token="body-md"
+                      class="font-body text-body-md text-light-on-surface tabular-nums"
+                      >Mon–Fri · 9am–5pm WAT</span
+                    >
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-primary text-title-lg shrink-0"
+                    aria-hidden="true"
+                    >link</span
+                  >
+                  <div class="flex flex-col">
+                    <span
+                      data-design-text-token="label-sm"
+                      class="font-label text-label-sm text-light-secondary"
+                      >LinkedIn</span
+                    >
+                    <a
+                      href="https://ng.linkedin.com/in/agbeniga-emmanuel-a305aa35a"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-design-text-token="body-md"
+                      class="font-body text-body-md text-light-primary hover:underline"
+                      >@agbeniga-emmanuel</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 1: Book Consultation -->
+              <form
+                id="booking-panel"
+                onsubmit="handleBookingSubmit(event)"
+                class="flex flex-col gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-xs">
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface"
+                    >Select consultation type</span
+                  >
+                  <div
+                    class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm"
+                    role="group"
+                    aria-label="Consultation type"
+                  >
+                    <button
+                      type="button"
+                      data-session="30-Min Discovery Call"
+                      onclick="setSessionType(this)"
+                      class="session-btn text-left p-gutter-md rounded-md bg-light-surface-variant border border-light-primary flex flex-col gap-gutter-xs transition-colors duration-state-change"
+                    >
+                      <span
+                        data-design-text-token="label-lg"
+                        class="font-label text-label-lg text-light-primary"
+                        >30-Min Discovery</span
+                      >
+                      <span
+                        data-design-text-token="body-md"
+                        class="font-body text-body-md text-light-on-surface-variant"
+                        >Initial business or brand review</span
+                      >
+                    </button>
+                    <button
+                      type="button"
+                      data-session="60-Min Strategy Session"
+                      onclick="setSessionType(this)"
+                      class="session-btn text-left p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs hover:bg-light-surface-container transition-colors duration-state-change"
+                    >
+                      <span
+                        data-design-text-token="label-lg"
+                        class="font-label text-label-lg text-light-on-surface"
+                        >60-Min Strategy</span
+                      >
+                      <span
+                        data-design-text-token="body-md"
+                        class="font-body text-body-md text-light-on-surface-variant"
+                        >Growth, leadership &amp; change</span
+                      >
+                    </button>
+                    <button
+                      type="button"
+                      data-session="Property Advisory Session"
+                      onclick="setSessionType(this)"
+                      class="session-btn text-left p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs hover:bg-light-surface-container transition-colors duration-state-change"
+                    >
+                      <span
+                        data-design-text-token="label-lg"
+                        class="font-label text-label-lg text-light-on-surface"
+                        >Property Advisory</span
+                      >
+                      <span
+                        data-design-text-token="body-md"
+                        class="font-body text-body-md text-light-on-surface-variant"
+                        >Real estate &amp; site consultation</span
+                      >
+                    </button>
+                  </div>
+                  <input
+                    type="hidden"
+                    id="selected-session"
+                    value="30-Min Discovery Call"
+                  />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span
+                      data-design-text-token="label-md"
+                      class="font-label text-label-md text-light-on-surface"
+                      >Meeting format</span
+                    >
+                    <div
+                      class="flex gap-gutter-sm"
+                      role="group"
+                      aria-label="Meeting format"
+                    >
+                      <button
+                        type="button"
+                        data-format="Virtual (Video / Call)"
+                        onclick="setMeetingFormat(this)"
+                        class="format-chip flex-1 px-gutter-md py-gutter-sm rounded-md font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change"
+                      >
+                        Virtual Call
+                      </button>
+                      <button
+                        type="button"
+                        data-format="In-Person (Enugu State)"
+                        onclick="setMeetingFormat(this)"
+                        class="format-chip flex-1 px-gutter-md py-gutter-sm rounded-md font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                      >
+                        Enugu In-Person
+                      </button>
+                    </div>
+                    <input
+                      type="hidden"
+                      id="selected-format"
+                      value="Virtual (Video / Call)"
+                    />
+                  </div>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span
+                      data-design-text-token="label-md"
+                      class="font-label text-label-md text-light-on-surface"
+                      >Preferred date</span
+                    >
+                    <input
+                      id="booking-date"
+                      type="date"
+                      required
+                      class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"
+                    />
+                  </label>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface"
+                    >Preferred time slot (WAT)</span
+                  >
+                  <div
+                    class="flex flex-wrap gap-gutter-sm"
+                    role="group"
+                    aria-label="Preferred time slot"
+                  >
+                    <button
+                      type="button"
+                      data-time="10:00 AM"
+                      onclick="setTimeSlot(this)"
+                      class="time-chip px-gutter-md py-gutter-xs rounded-full font-label text-label-md tabular-nums bg-light-primary text-light-on-primary transition-colors duration-state-change"
+                    >
+                      10:00 AM
+                    </button>
+                    <button
+                      type="button"
+                      data-time="12:00 PM"
+                      onclick="setTimeSlot(this)"
+                      class="time-chip px-gutter-md py-gutter-xs rounded-full font-label text-label-md tabular-nums bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                    >
+                      12:00 PM
+                    </button>
+                    <button
+                      type="button"
+                      data-time="2:00 PM"
+                      onclick="setTimeSlot(this)"
+                      class="time-chip px-gutter-md py-gutter-xs rounded-full font-label text-label-md tabular-nums bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                    >
+                      2:00 PM
+                    </button>
+                    <button
+                      type="button"
+                      data-time="4:00 PM"
+                      onclick="setTimeSlot(this)"
+                      class="time-chip px-gutter-md py-gutter-xs rounded-full font-label text-label-md tabular-nums bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                    >
+                      4:00 PM
+                    </button>
+                  </div>
+                  <input type="hidden" id="selected-time" value="10:00 AM" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span
+                      data-design-text-token="label-md"
+                      class="font-label text-label-md text-light-on-surface"
+                      >Full name</span
+                    >
+                    <input
+                      type="text"
+                      required
+                      placeholder="Chinedu Okafor"
+                      class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"
+                    />
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span
+                      data-design-text-token="label-md"
+                      class="font-label text-label-md text-light-on-surface"
+                      >Email address</span
+                    >
+                    <input
+                      type="email"
+                      required
+                      placeholder="name@company.com"
+                      inputmode="email"
+                      class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"
+                    />
+                  </label>
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs"
+                >
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Confirmation details will be prepared for your selected
+                    slot.
+                  </p>
+                  <button
+                    data-component-id="button-primary"
+                    data-component-type="button"
+                    data-component-variant="primary"
+                    type="submit"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change"
+                  >
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >calendar_month</span
+                    >
+                    <span
+                      data-design-text-token="label-lg"
+                      class="font-label text-label-lg"
+                      >Confirm booking</span
+                    >
+                  </button>
+                </div>
+              </form>
+
+              <!-- Panel 2: Send Direct Message -->
+              <form
+                id="inquiry-form"
+                hidden
+                onsubmit="handleInquirySubmit(event)"
+                class="flex flex-col gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-xs">
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface"
+                    >Inquiry topic</span
+                  >
+                  <div
+                    class="flex flex-wrap gap-gutter-sm"
+                    role="group"
+                    aria-label="Inquiry topic"
+                  >
+                    <button
+                      type="button"
+                      data-topic="Business Consulting"
+                      onclick="setTopicChip(this)"
+                      class="topic-chip px-gutter-md py-gutter-sm rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change"
+                    >
+                      Business Consulting
+                    </button>
+                    <button
+                      type="button"
+                      data-topic="Real Estate &amp; Property"
+                      onclick="setTopicChip(this)"
+                      class="topic-chip px-gutter-md py-gutter-sm rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                    >
+                      Real Estate &amp; Property
+                    </button>
+                    <button
+                      type="button"
+                      data-topic="Leadership &amp; Speaking"
+                      onclick="setTopicChip(this)"
+                      class="topic-chip px-gutter-md py-gutter-sm rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"
+                    >
+                      Leadership &amp; Speaking
+                    </button>
+                  </div>
+                  <input
+                    type="hidden"
+                    id="selected-topic"
+                    value="Business Consulting"
+                  />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <label
+                    data-component-id="input-field-text"
+                    data-component-type="input-field"
+                    data-component-variant="text"
+                    class="flex flex-col gap-gutter-xs"
+                  >
+                    <span
+                      data-design-text-token="label-md"
+                      class="font-label text-label-md text-light-on-surface"
+                      >Full name</span
+                    >
+                    <input
+                      type="text"
+                      required
+                      placeholder="Chinedu Okafor"
+                      class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"
+                    />
+                  </label>
+
+                  <label
+                    data-component-id="input-field-icon"
+                    data-component-type="input-field"
+                    data-component-variant="with-icon"
+                    class="flex flex-col gap-gutter-xs"
+                  >
+                    <span
+                      data-design-text-token="label-md"
+                      class="font-label text-label-md text-light-on-surface"
+                      >Email address</span
+                    >
+                    <div class="relative flex items-center">
+                      <span
+                        aria-hidden="true"
+                        class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant text-title-md pointer-events-none"
+                        >mail</span
+                      >
+                      <input
+                        type="email"
+                        required
+                        placeholder="name@company.com"
+                        inputmode="email"
+                        class="w-full pl-10 pr-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"
+                      />
+                    </div>
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface"
+                    >How can Emmanuel help?</span
+                  >
+                  <textarea
+                    rows="3"
+                    required
+                    placeholder="Share a brief note about your business goals or property requirements..."
+                    class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"
+                  ></textarea>
+                </label>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs"
+                >
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant"
+                  >
+                    Enugu State, Nigeria · LinkedIn: @agbeniga-emmanuel
+                  </p>
+                  <button
+                    data-component-id="button-primary"
+                    data-component-type="button"
+                    data-component-variant="primary"
+                    type="submit"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change"
+                  >
+                    <span
+                      data-design-text-token="label-lg"
+                      class="font-label text-label-lg"
+                      >Send inquiry</span
+                    >
+                    <span
+                      class="material-symbols-outlined text-title-md"
+                      aria-hidden="true"
+                      >send</span
+                    >
+                  </button>
+                </div>
+              </form>
+
+              <div
+                id="inquiry-confirmation"
+                hidden
+                class="rounded-md bg-light-surface-variant p-gutter-md flex items-center gap-gutter-sm text-light-on-surface"
+              >
+                <span
+                  class="material-symbols-outlined text-light-primary"
+                  aria-hidden="true"
+                  >check_circle</span
+                >
+                <p
+                  id="confirmation-text"
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                ></p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer
+        class="border-t border-light-outline-variant bg-light-surface-container-low"
+      >
+        <div
+          class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm sm:gap-gutter-md text-center sm:text-left"
+        >
+          <p
+            data-design-text-token="body-md"
+            class="font-body text-body-md text-light-on-surface-variant"
+          >
+            Agbeniga Emmanuel · Business Consultant &amp; Digital Professional ·
+            Enugu State, Nigeria
+          </p>
+          <a
+            href="https://ng.linkedin.com/in/agbeniga-emmanuel-a305aa35a"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-design-text-token="label-lg"
+            class="font-label text-label-lg text-light-primary hover:underline shrink-0"
+          >
+            LinkedIn Profile
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      function toggleMobileMenu() {
+        var nav = document.getElementById("mobile-nav");
+        nav.hidden = !nav.hidden;
+      }
+
+      function filterServices(category, btn) {
+        document.querySelectorAll(".service-tab").forEach(function (tab) {
+          tab.classList.remove("bg-light-primary", "text-light-on-primary");
+          tab.classList.add("text-light-on-surface-variant");
+          tab.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("bg-light-primary", "text-light-on-primary");
+        btn.classList.remove("text-light-on-surface-variant");
+        btn.setAttribute("aria-selected", "true");
+
+        document
+          .querySelectorAll("#services-grid article")
+          .forEach(function (card) {
+            if (
+              category === "all" ||
+              card.getAttribute("data-category") === category
+            ) {
+              card.hidden = false;
+            } else {
+              card.hidden = true;
+            }
+          });
+      }
+
+      function switchContactMode(mode) {
+        var bookingPanel = document.getElementById("booking-panel");
+        var inquiryPanel = document.getElementById("inquiry-form");
+        var bookingTab = document.getElementById("tab-booking");
+        var messageTab = document.getElementById("tab-message");
+        document.getElementById("inquiry-confirmation").hidden = true;
+
+        if (mode === "booking") {
+          bookingPanel.hidden = false;
+          inquiryPanel.hidden = true;
+          bookingTab.classList.add("bg-light-primary", "text-light-on-primary");
+          bookingTab.classList.remove("text-light-on-surface-variant");
+          bookingTab.setAttribute("aria-selected", "true");
+          messageTab.classList.remove(
+            "bg-light-primary",
+            "text-light-on-primary",
+          );
+          messageTab.classList.add("text-light-on-surface-variant");
+          messageTab.setAttribute("aria-selected", "false");
+        } else {
+          bookingPanel.hidden = true;
+          inquiryPanel.hidden = false;
+          messageTab.classList.add("bg-light-primary", "text-light-on-primary");
+          messageTab.classList.remove("text-light-on-surface-variant");
+          messageTab.setAttribute("aria-selected", "true");
+          bookingTab.classList.remove(
+            "bg-light-primary",
+            "text-light-on-primary",
+          );
+          bookingTab.classList.add("text-light-on-surface-variant");
+          bookingTab.setAttribute("aria-selected", "false");
+        }
+      }
+
+      function setSessionType(btn) {
+        document.getElementById("selected-session").value =
+          btn.getAttribute("data-session");
+        document.querySelectorAll(".session-btn").forEach(function (item) {
+          item.classList.remove(
+            "bg-light-surface-variant",
+            "border-light-primary",
+          );
+          item.classList.add(
+            "bg-light-surface-container-low",
+            "border-light-outline-variant",
+          );
+        });
+        btn.classList.add("bg-light-surface-variant", "border-light-primary");
+        btn.classList.remove(
+          "bg-light-surface-container-low",
+          "border-light-outline-variant",
+        );
+      }
+
+      function setMeetingFormat(btn) {
+        document.getElementById("selected-format").value =
+          btn.getAttribute("data-format");
+        document.querySelectorAll(".format-chip").forEach(function (chip) {
+          chip.classList.remove("bg-light-primary", "text-light-on-primary");
+          chip.classList.add(
+            "bg-light-surface-container-low",
+            "text-light-on-surface-variant",
+          );
+        });
+        btn.classList.add("bg-light-primary", "text-light-on-primary");
+        btn.classList.remove(
+          "bg-light-surface-container-low",
+          "text-light-on-surface-variant",
+        );
+      }
+
+      function setTimeSlot(btn) {
+        document.getElementById("selected-time").value =
+          btn.getAttribute("data-time");
+        document.querySelectorAll(".time-chip").forEach(function (chip) {
+          chip.classList.remove("bg-light-primary", "text-light-on-primary");
+          chip.classList.add(
+            "bg-light-surface-container-low",
+            "text-light-on-surface-variant",
+          );
+        });
+        btn.classList.add("bg-light-primary", "text-light-on-primary");
+        btn.classList.remove(
+          "bg-light-surface-container-low",
+          "text-light-on-surface-variant",
+        );
+      }
+
+      function setTopicChip(btn) {
+        var topic = btn.getAttribute("data-topic");
+        document.getElementById("selected-topic").value = topic;
+        document.querySelectorAll(".topic-chip").forEach(function (chip) {
+          chip.classList.remove("bg-light-primary", "text-light-on-primary");
+          chip.classList.add(
+            "bg-light-surface-container-low",
+            "text-light-on-surface-variant",
+          );
+        });
+        btn.classList.add("bg-light-primary", "text-light-on-primary");
+        btn.classList.remove(
+          "bg-light-surface-container-low",
+          "text-light-on-surface-variant",
+        );
+      }
+
+      function selectInquiryTopic(topic) {
+        if (topic === "Business Consulting") {
+          switchContactMode("booking");
+        } else {
+          switchContactMode("message");
+          var targetChip = document.querySelector(
+            '.topic-chip[data-topic="' + topic + '"]',
+          );
+          if (targetChip) setTopicChip(targetChip);
+        }
+        document
+          .getElementById("contact")
+          .scrollIntoView({ behavior: "smooth" });
+      }
+
+      function handleBookingSubmit(e) {
+        e.preventDefault();
+        var session = document.getElementById("selected-session").value;
+        var format = document.getElementById("selected-format").value;
+        var date = document.getElementById("booking-date").value;
+        var time = document.getElementById("selected-time").value;
+        var box = document.getElementById("inquiry-confirmation");
+        var text = document.getElementById("confirmation-text");
+        text.textContent =
+          "Confirmed: " +
+          session +
+          " (" +
+          format +
+          ") on " +
+          date +
+          " at " +
+          time +
+          " WAT.";
+        box.hidden = false;
+      }
+
+      function handleInquirySubmit(e) {
+        e.preventDefault();
+        var topic = document.getElementById("selected-topic").value;
+        var box = document.getElementById("inquiry-confirmation");
+        var text = document.getElementById("confirmation-text");
+        text.textContent =
+          "Thank you. Your " + topic + " inquiry has been recorded.";
+        box.hidden = false;
+      }
+    </script>
+  </body>
+</html>
